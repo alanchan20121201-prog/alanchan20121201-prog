@@ -91,5 +91,13 @@
     "ja": "日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ",
     "_source": "日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁",
     "_draft": true
+  },
+  "GestureOS": {
+    "zh-cn": "手势操作系统 - 本地手势控制，使用自定义模型",
+    "zh-tw": "GestureOS - 本地手勢控制與自訂模型",
+    "en": "GestureOS - local gesture control with custom models",
+    "ja": "GestureOS - ローカルなジェスチャコントロール with カスタムモデル",
+    "_source": "GestureOS - local gesture control with custom models",
+    "_draft": true
   }
 }
