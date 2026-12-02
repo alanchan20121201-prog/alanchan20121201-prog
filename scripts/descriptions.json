@@ -93,11 +93,10 @@
     "_draft": true
   },
   "GestureOS": {
-    "zh-cn": "手势操作系统 - 本地手势控制，使用自定义模型",
-    "zh-tw": "GestureOS - 本地手勢控制與自訂模型",
+    "zh-cn": "GestureOS - 本地手势控制，使用自定义模型",
+    "zh-tw": "GestureOS - 本地手勢控制搭配自訂模型",
     "en": "GestureOS - local gesture control with custom models",
-    "ja": "GestureOS - ローカルなジェスチャコントロール with カスタムモデル",
-    "_source": "GestureOS - local gesture control with custom models",
-    "_draft": true
+    "ja": "GestureOS - カスタムモデルを用いたローカルなジェスチャー制御",
+    "_source": "GestureOS - local gesture control with custom models"
   }
 }
