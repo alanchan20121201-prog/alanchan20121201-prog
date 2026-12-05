@@ -18,7 +18,7 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.1.0` | 2026-12-05 |
+| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.0` | 2026-12-05 |
 | 2 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手势控制，使用自定义模型 | `Python` | `v1.0.0` | 2026-12-02 |
 | 3 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-11-28 |
 | 4 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
@@ -47,7 +47,7 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.1.0` | 2026-12-05 |
+| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.0` | 2026-12-05 |
 | 2 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手勢控制搭配自訂模型 | `Python` | `v1.0.0` | 2026-12-02 |
 | 3 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-11-28 |
 | 4 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
@@ -76,7 +76,7 @@ Self-built tools and experiments · All open source · 16 in total
 
 | # | Project | Description | Language | Version | Updated |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.1.0` | 2026-12-05 |
+| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.0` | 2026-12-05 |
 | 2 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - local gesture control with custom models | `Python` | `v1.0.0` | 2026-12-02 |
 | 3 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use | `Python` | `v1.13.0` | 2026-11-28 |
 | 4 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
@@ -105,7 +105,7 @@ Self-built tools and experiments · All open source · 16 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.1.0` | 2026-12-05 |
+| 1 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.0` | 2026-12-05 |
 | 2 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - カスタムモデルを用いたローカルなジェスチャー制御 | `Python` | `v1.0.0` | 2026-12-02 |
 | 3 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-11-28 |
 | 4 | [alan.github.io](https://github.com/alanchan20121201-prog/alan.github.io) | — | `JavaScript` | — | 2026-11-18 |
