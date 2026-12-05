@@ -18,7 +18,7 @@
 
 | # | 项目 | 说明 | 语言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | Build local automation rules to replace repetitive actions; runs entirely on-device with no network access. | `C#` | `v1.0.0` | 2026-12-05 |
+| 1 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 构建本地自动化规则以替代重复操作；完全在设备上运行且无需网络访问。 | `C#` | `v1.0.0` | 2026-12-05 |
 | 2 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
 | 3 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手势控制，使用自定义模型 | `Python` | `v1.0.0` | 2026-12-02 |
 | 4 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日语单词练习器：汉字标假名、四选一、间隔重复、单词簿，含可离线使用的手机版网页 | `Python` | `v1.13.0` | 2026-11-28 |
@@ -48,7 +48,7 @@
 
 | # | 專案 | 說明 | 語言 | 版本 | 最近更新 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | Build local automation rules to replace repetitive actions; runs entirely on-device with no network access. | `C#` | `v1.0.0` | 2026-12-05 |
+| 1 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | 建立本地自動化規則以取代重複動作；完全在設備上運行，無網路存取。 | `C#` | `v1.0.0` | 2026-12-05 |
 | 2 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
 | 3 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - 本地手勢控制搭配自訂模型 | `Python` | `v1.0.0` | 2026-12-02 |
 | 4 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日語單字練習器：漢字標假名、四選一、間隔重複、單字簿，含可離線使用的手機版網頁 | `Python` | `v1.13.0` | 2026-11-28 |
@@ -108,7 +108,7 @@ Self-built tools and experiments · All open source · 17 in total
 
 | # | プロジェクト | 説明 | 言語 | バージョン | 更新日 |
 |:-:|:--|:--|:--|:-:|:--|
-| 1 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | Build local automation rules to replace repetitive actions; runs entirely on-device with no network access. | `C#` | `v1.0.0` | 2026-12-05 |
+| 1 | [CustomTrigger](https://github.com/alanchan20121201-prog/CustomTrigger) `MIT` | ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。 | `C#` | `v1.0.0` | 2026-12-05 |
 | 2 | [FileBox](https://github.com/alanchan20121201-prog/FileBox) | — | `C#` | `v0.2.1` | 2026-12-05 |
 | 3 | [GestureOS](https://github.com/alanchan20121201-prog/GestureOS) | GestureOS - カスタムモデルを用いたローカルなジェスチャー制御 | `Python` | `v1.0.0` | 2026-12-02 |
 | 4 | [kotoba-dojo](https://github.com/alanchan20121201-prog/kotoba-dojo) | 日本語単語練習器：漢字標仮名、四選一、間隔重複、単字帳、含むオフライン利用可能なモバイル版ウェブページ | `Python` | `v1.13.0` | 2026-11-28 |
