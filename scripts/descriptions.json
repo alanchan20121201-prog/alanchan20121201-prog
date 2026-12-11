@@ -106,5 +106,13 @@
     "ja": "ローカルの自動化ルールを構築して、繰り返しの操作を置き換え；完全にデバイス上で動作し、ネットワークアクセスなしで。",
     "_source": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
     "_draft": true
+  },
+  "ModelWorkbench": {
+    "zh-cn": "用精炼的图形用户界面从头训练一个小字符级GPT。",
+    "zh-tw": "從頭開始訓練一個字元層級的小GPT，搭配精煉的GUI。",
+    "en": "Train a small character-level GPT from scratch with a polished GUI.",
+    "ja": "小さな文字レベルのGPTをきれいなGUIでゼロから訓練する",
+    "_source": "Train a small character-level GPT from scratch with a polished GUI. 从零训练小型语言模型，图形界面，支持 AI 蒸馏与外部调用。",
+    "_draft": true
   }
 }
